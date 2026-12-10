@@ -9,6 +9,7 @@ import LevelStage from '../components/LevelStage'
 import QuizBoard from '../components/QuizBoard'
 import ComicBubble from '../ui/ComicBubble'
 import useLevelDialog from '../hooks/useLevelDialog'
+import { POINTS_PER_QUESTION, setLevelScore } from '../utils/gameStorage'
 
 const LEVEL_TWO_DIALOGS = {
     prompts: [
@@ -29,12 +30,12 @@ export default function LevelTwo({ onComplete }) {
     const handleStatusChange = (event) => {
         handleQuizStatus(event)
         if (event.type === 'finish') {
-            localStorage.setItem('scoreLevel2', String(event.score))
+            setLevelScore(2, event.score)
         }
     }
 
     const handleComplete = (score) => {
-        localStorage.setItem('scoreLevel2', String(score))
+        setLevelScore(2, score)
         if (onComplete) {
             onComplete(score)
         } else {
@@ -73,6 +74,7 @@ export default function LevelTwo({ onComplete }) {
             <QuizBoard
                 levelNumber={2}
                 questions={questions}
+                pointsPerQuestion={POINTS_PER_QUESTION}
                 questionClassName="h-34"
                 questionTextClassName="text-base"
                 correctFeedback="Keren! Kamu berhasil menentukan wilayahnya!"

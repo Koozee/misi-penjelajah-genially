@@ -7,19 +7,20 @@ import signLevel1 from '../assets/img/sign_level_1.webp'
 import ComicBubble from '../ui/ComicBubble'
 import WoodenSignButton from '../ui/WoodenSignButton'
 import NameInputModal from '../components/NameInputModal'
-
-const PLAYER_NAME_KEY = 'playerName'
+import {
+    getPlayerName,
+    resetMissionScores,
+    setPlayerName as savePlayerName,
+} from '../utils/gameStorage'
 
 export default function Home() {
     const navigate = useNavigate()
-    const [playerName, setPlayerName] = useState(
-        () => localStorage.getItem(PLAYER_NAME_KEY) || ''
-    )
+    const [playerName, setPlayerName] = useState(() => getPlayerName())
     const [step, setStep] = useState(0)
     const [isNameModalOpen, setIsNameModalOpen] = useState(false)
 
     const handleSaveName = (name) => {
-        localStorage.setItem(PLAYER_NAME_KEY, name)
+        savePlayerName(name)
         setPlayerName(name)
         setIsNameModalOpen(false)
         if (step === 0) {
@@ -42,6 +43,7 @@ export default function Home() {
             setIsNameModalOpen(true)
             return
         }
+        resetMissionScores()
         navigate('/level-one')
     }
 

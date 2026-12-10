@@ -9,6 +9,7 @@ import LevelStage from '../components/LevelStage'
 import QuizBoard from '../components/QuizBoard'
 import ComicBubble from '../ui/ComicBubble'
 import useLevelDialog from '../hooks/useLevelDialog'
+import { POINTS_PER_QUESTION, setLevelScore } from '../utils/gameStorage'
 
 const levelOneImages = import.meta.glob('../assets/img/level_1/*.jpg', {
     eager: true,
@@ -34,12 +35,12 @@ export default function LevelOne({ onComplete }) {
     const handleStatusChange = (event) => {
         handleQuizStatus(event)
         if (event.type === 'finish') {
-            localStorage.setItem('scoreLevel1', String(event.score))
+            setLevelScore(1, event.score)
         }
     }
 
     const handleComplete = (score) => {
-        localStorage.setItem('scoreLevel1', String(score))
+        setLevelScore(1, score)
         if (onComplete) {
             onComplete(score)
         } else {
@@ -79,6 +80,7 @@ export default function LevelOne({ onComplete }) {
                 levelNumber={1}
                 questions={questions}
                 imageMap={levelOneImages}
+                pointsPerQuestion={POINTS_PER_QUESTION}
                 correctFeedback="Hebat! Kamu berhasil mengenalinya!"
                 wrongFeedback="Oops... jawabanmu belum tepat!"
                 closingMessage={LEVEL_ONE_DIALOGS.finish}

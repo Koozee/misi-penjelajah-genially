@@ -1,13 +1,13 @@
 import { useNavigate } from 'react-router'
 import bgLevel3 from '../assets/img/bg_level_3.jpeg'
 import papanTulis from '../assets/img/papan_tulis.webp'
-import orangutan from '../assets/img/orangutan.webp'
 import boyGirlSearching from '../assets/img/boy_girl_searching.webp'
 import questions from '../data/level-three.json'
 import LevelStage from '../components/LevelStage'
 import QuizBoard from '../components/QuizBoard'
 import ComicBubble from '../ui/ComicBubble'
 import useLevelDialog from '../hooks/useLevelDialog'
+import { POINTS_PER_QUESTION, setLevelScore } from '../utils/gameStorage'
 
 const LEVEL_THREE_DIALOGS = {
     prompts: [
@@ -30,12 +30,12 @@ export default function LevelThree({ onComplete }) {
     const handleStatusChange = (event) => {
         handleQuizStatus(event)
         if (event.type === 'finish') {
-            localStorage.setItem('scoreLevel3', String(event.score))
+            setLevelScore(3, event.score)
         }
     }
 
     const handleComplete = (score) => {
-        localStorage.setItem('scoreLevel3', String(score))
+        setLevelScore(3, score)
         if (onComplete) {
             onComplete(score)
         } else {
@@ -68,6 +68,7 @@ export default function LevelThree({ onComplete }) {
             <QuizBoard
                 levelNumber={3}
                 questions={questions}
+                pointsPerQuestion={POINTS_PER_QUESTION}
                 questionClassName="h-36"
                 questionTextClassName="text-sm md:text-[15px]"
                 correctFeedback="Luar biasa! Analisismu tepat!"
