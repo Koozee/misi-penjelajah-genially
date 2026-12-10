@@ -1,6 +1,12 @@
-export default function QuestionDisplay({ question, imageSrc, imageAlt = 'Ilustrasi soal' }) {
+export default function QuestionDisplay({
+    question,
+    imageSrc,
+    imageAlt = 'Ilustrasi soal',
+    className = 'h-48',
+    textClassName = 'text-lg',
+}) {
     return (
-        <div className="flex items-start gap-4 h-44 overflow-y-auto pr-1">
+        <div className={`flex items-start gap-4 overflow-y-auto pr-1 ${className}`}>
             {imageSrc && (
                 <img
                     draggable={false}
@@ -9,7 +15,7 @@ export default function QuestionDisplay({ question, imageSrc, imageAlt = 'Ilustr
                     className="w-44 h-36 object-cover rounded-xl border-2 border-white/30 shrink-0 bg-black/20"
                 />
             )}
-            <p className="text-white text-sm md:text-lg leading-snug whitespace-pre-line">
+            <p className={`text-white leading-snug whitespace-pre-line ${textClassName}`}>
                 {question}
             </p>
         </div>

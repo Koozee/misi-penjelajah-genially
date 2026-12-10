@@ -21,7 +21,6 @@ export default function ComicBubble({
     if (!message) return null
 
     const fill = MOOD_FILLS[mood] ?? '#ffffff'
-    const isLong = typeof message === 'string' && message.length > 55
     const tailPath =
         tailPosition === 'bottom-left'
             ? 'M105 142 C92 162, 68 176, 48 184 C60 166, 68 150, 72 134 Z'

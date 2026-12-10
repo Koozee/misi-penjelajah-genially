@@ -42,12 +42,16 @@ export default function OptionButton({
     disabled = false,
     onClick,
 }) {
+    const isLongText = typeof text === 'string' && text.length > 35
+
     return (
         <button
             type="button"
             disabled={disabled}
             onClick={onClick}
-            className={`flex items-center gap-2.5 min-h-12 px-4 py-2 rounded-xl border text-left text-sm md:text-base font-medium transition ${STATE_STYLES[state]}`}
+            className={`flex items-center gap-2.5 min-h-12 px-4 py-2 rounded-xl border text-left font-medium leading-snug transition ${
+                isLongText ? 'text-xs md:text-sm' : 'text-sm md:text-base'
+            } ${STATE_STYLES[state]}`}
         >
             <span className="w-7 h-7 rounded-lg bg-black/25 flex items-center justify-center font-bold text-xs shrink-0">
                 {label}

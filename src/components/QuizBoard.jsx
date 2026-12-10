@@ -16,6 +16,9 @@ export default function QuizBoard({
     wrongFeedback = 'Oops... jawabanmu belum tepat!',
     closingMessage,
     nextLevelLabel,
+    nextSignImage,
+    questionClassName,
+    questionTextClassName,
     onComplete,
     onStatusChange,
 }) {
@@ -94,6 +97,7 @@ export default function QuizBoard({
                 maxScore={questions.length * pointsPerQuestion}
                 closingMessage={closingMessage}
                 nextLabel={nextLevelLabel}
+                nextSignImage={nextSignImage}
                 onRestart={handleRestart}
                 onNext={onComplete ? () => onComplete(score) : undefined}
             />
@@ -112,6 +116,8 @@ export default function QuizBoard({
                 question={currentQuestion.question}
                 imageSrc={imageSrc}
                 imageAlt={`Soal ${currentIndex + 1}`}
+                className={questionClassName}
+                textClassName={questionTextClassName}
             />
 
             <div className="grid grid-cols-2 auto-rows-fr gap-2">

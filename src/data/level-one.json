@@ -1,7 +1,7 @@
 [
   {
     "image": "../assets/img/level_1/Q1.jpg",
-    "question": "Perhatikan deskripsi berikut!\nBurung ini memiliki kebiasaan unik, yaitu tidak mengerami telurnya.\nTelurnya ditanam di pasir atau tanah hangat agar menetas sendiri.\nUkuran telurnya jauh lebih besar dibanding burung lain.\nHewan tersebut banyak ditemukan di wilayah ...",
+    "question": "Perhatikan deskripsi berikut!\nBurung ini memiliki kebiasaan unik, yaitu tidak mengerami telurnya. Telurnya ditanam di pasir atau tanah hangat agar menetas sendiri. Ukuran telurnya jauh lebih besar dibanding burung lain. Hewan tersebut banyak ditemukan di wilayah ...",
     "answer": [
       "Papua",
       "Nusa Tenggara",
@@ -12,7 +12,7 @@
   },
   {
     "image": "../assets/img/level_1/Q2.jpg",
-    "question": "Tebak tumbuhan berikut!\nBunga ini dikenal sebagai bunga terbesar di dunia.\nMengeluarkan bau menyengat seperti bangkai dan hidup di hutan lembab.\nTidak memiliki batang, daun, maupun akar sejati.\nTumbuhan ini berasal dari wilayah ...",
+    "question": "Tebak tumbuhan berikut!\nBunga ini dikenal sebagai bunga terbesar di dunia. Mengeluarkan bau menyengat seperti bangkai dan hidup di hutan lembab. Tidak memiliki batang, daun, maupun akar sejati.\nTumbuhan ini berasal dari wilayah ...",
     "answer": [
       "Jawa",
       "Sumatera",
@@ -23,7 +23,7 @@
   },
   {
     "image": "../assets/img/level_1/Q3.jpg",
-    "question": "Siapakah hewan ini?\nHewan ini adalah reptil terbesar di dunia.\nMemiliki tubuh besar, kulit bersisik, dan hidup di daerah kering seperti savana.\nHabitat aslinya berada di ...",
+    "question": "Siapakah hewan ini?\nHewan ini adalah reptil terbesar di dunia. Memiliki tubuh besar, kulit bersisik, dan hidup di daerah kering seperti savana. Habitat aslinya berada di ...",
     "answer": [
       "Kalimantan",
       "Sumatera",
@@ -34,7 +34,7 @@
   },
   {
     "image": "../assets/img/level_1/Q4.jpg",
-    "question": "Kenali burung berikut!\nBurung ini memiliki bulu yang sangat indah dan berwarna-warni.\nSering melakukan tarian untuk menarik pasangan.\nBurung tersebut berasal dari wilayah ...",
+    "question": "Kenali burung berikut!\nBurung ini memiliki bulu yang sangat indah dan berwarna-warni. Sering melakukan tarian untuk menarik pasangan. Burung tersebut berasal dari wilayah ...",
     "answer": [
       "Papua",
       "Jawa",
@@ -45,7 +45,7 @@
   },
   {
     "image": "../assets/img/level_1/Q5.jpg",
-    "question": "Tumbuhan apakah ini?\nTanaman ini dimanfaatkan sebagai makanan pokok.\nTumbuh di daerah rawa dan batangnya diolah menjadi tepung.\nTanaman ini banyak ditemukan di wilayah ...",
+    "question": "Tumbuhan apakah ini?\nTanaman ini dimanfaatkan sebagai makanan pokok. Tumbuh di daerah rawa dan batangnya diolah menjadi tepung. Tanaman ini banyak ditemukan di wilayah ...",
     "answer": [
       "Sumatera",
       "Nusa Tenggara",
@@ -56,7 +56,7 @@
   },
   {
     "image": "../assets/img/level_1/Q6.jpg",
-    "question": "Kenali hewan berikut!\nHewan ini memiliki hidung panjang yang khas.\nHidup di hutan bakau dan sering bergerak berkelompok.\nHewan tersebut banyak ditemukan di daerah ...",
+    "question": "Kenali hewan berikut!\nHewan ini memiliki hidung panjang yang khas. Hidup di hutan bakau dan sering bergerak berkelompok. Hewan tersebut banyak ditemukan di daerah ...",
     "answer": [
       "Jawa Timur",
       "Kalimantan",
@@ -67,7 +67,7 @@
   },
   {
     "image": "../assets/img/level_1/Q7.jpg",
-    "question": "Tebak tanaman ini!\nTanaman ini menghasilkan bunga yang digunakan sebagai bumbu masakan.\nBiasanya dikeringkan dan memiliki aroma khas yang kuat.\nTanaman tersebut banyak ditemukan di daerah ...",
+    "question": "Tebak tanaman ini!\nTanaman ini menghasilkan bunga yang digunakan sebagai bumbu masakan. Biasanya dikeringkan dan memiliki aroma khas yang kuat. Tanaman tersebut banyak ditemukan di daerah ...",
     "answer": [
       "Maluku",
       "Jawa",
@@ -78,7 +78,7 @@
   },
   {
     "image": "../assets/img/level_1/Q8.jpg",
-    "question": "Perhatikan deskripsi berikut!\nPohon ini dijuluki kayu besi karena sangat kuat dan tahan lama.\nSering digunakan untuk bahan bangunan.\nPohon tersebut banyak ditemukan di daerah ...",
+    "question": "Perhatikan deskripsi berikut!\nPohon ini dijuluki kayu besi karena sangat kuat dan tahan lama. Sering digunakan untuk bahan bangunan. Pohon tersebut banyak ditemukan di daerah ...",
     "answer": [
       "Sulawesi",
       "Bali",
@@ -89,7 +89,7 @@
   },
   {
     "image": "../assets/img/level_1/Q9.jpg",
-    "question": "Siapakah hewan ini?\nHewan ini memiliki tubuh besar dan ditutupi rambut berwarna cokelat kemerahan.\nMemiliki lengan panjang dan hidup di pepohonan (arboreal).\nHewan ini termasuk primata yang cerdas dan dilindungi.\nHewan tersebut banyak ditemukan di daerah ...",
+    "question": "Siapakah hewan ini?\nHewan ini memiliki tubuh besar dan ditutupi rambut berwarna cokelat kemerahan. Memiliki lengan panjang dan hidup di pepohonan (arboreal). Hewan ini termasuk primata yang cerdas dan dilindungi. Hewan tersebut banyak ditemukan di daerah ...",
     "answer": [
       "Kalimantan",
       "Sulawesi",
@@ -100,7 +100,7 @@
   },
   {
     "image": "../assets/img/level_1/Q10.jpg",
-    "question": "Kenali tanaman berikut!\nTanaman ini menghasilkan kayu yang harum dan bernilai tinggi.\nSering digunakan untuk parfum dan kerajinan.\nPohon tersebut banyak ditemukan di daerah ...",
+    "question": "Kenali tanaman berikut!\nTanaman ini menghasilkan kayu yang harum dan bernilai tinggi. Sering digunakan untuk parfum dan kerajinan. Pohon tersebut banyak ditemukan di daerah ...",
     "answer": [
       "Jawa",
       "Kalimantan",

@@ -4,6 +4,8 @@ import { BrowserRouter, Route, Routes } from 'react-router'
 import './index.css'
 import LevelOne from './pages/LevelOne'
 import Home from './pages'
+import LevelTwo from './pages/LevelTwo'
+import LevelThree from './pages/LevelThree'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -11,6 +13,8 @@ createRoot(document.getElementById('root')).render(
     <Routes>
       <Route path='/' Component={Home}/>
       <Route path='/level-one' Component={LevelOne}/>
+      <Route path='/level-two' Component={LevelTwo}/>
+      <Route path='/level-three' Component={LevelThree}/>
     </Routes>
     </BrowserRouter>
   </StrictMode>,

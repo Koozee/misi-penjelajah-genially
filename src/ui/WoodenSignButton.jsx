@@ -3,6 +3,7 @@ export default function WoodenSignButton({
     alt = 'Papan Level',
     onClick,
     className = '',
+    imgClassName = 'w-64 md:w-80',
 }) {
     return (
         <button
@@ -14,7 +15,7 @@ export default function WoodenSignButton({
                 draggable={false}
                 src={src}
                 alt={alt}
-                className="w-64 md:w-80 h-auto object-contain drop-shadow-[0_10px_18px_rgba(0,0,0,0.35)]"
+                className={`${imgClassName} h-auto object-contain drop-shadow-[0_10px_18px_rgba(0,0,0,0.35)]`}
             />
         </button>
     )

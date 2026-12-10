@@ -1,7 +1,9 @@
+import { useNavigate } from 'react-router'
 import bgLevel1 from '../assets/img/bg_level_1.jpeg'
 import papanTulis from '../assets/img/papan_tulis.webp'
 import burungCendrawasih from '../assets/img/burung_cendrawasih.webp'
 import boySearching from '../assets/img/boy_searching.webp'
+import signLevel2 from '../assets/img/sign_level_2.webp'
 import questions from '../data/level-one.json'
 import LevelStage from '../components/LevelStage'
 import QuizBoard from '../components/QuizBoard'
@@ -22,11 +24,28 @@ const LEVEL_ONE_DIALOGS = {
     ],
     correct: 'Hebat! Kamu berhasil mengenalinya! Kamu mulai memahami ciri-ciri makhluk hidup!',
     wrong: 'Oops... jawabanmu belum tepat! Yuk, lebih teliti lagi di soal berikutnya!',
-    finish: 'Bagus! Kamu sudah mulai mengenali makhluk hidup. Sekarang... siap ke tantangan berikutnya?',
+    finish: 'Bagus! Kamu sudah mulai mengenali makhluk hidup. Siap ke tantangan berikutnya?',
 }
 
 export default function LevelOne({ onComplete }) {
+    const navigate = useNavigate()
     const { bubble, handleQuizStatus } = useLevelDialog(LEVEL_ONE_DIALOGS)
+
+    const handleStatusChange = (event) => {
+        handleQuizStatus(event)
+        if (event.type === 'finish') {
+            localStorage.setItem('scoreLevel1', String(event.score))
+        }
+    }
+
+    const handleComplete = (score) => {
+        localStorage.setItem('scoreLevel1', String(score))
+        if (onComplete) {
+            onComplete(score)
+        } else {
+            navigate('/level-two')
+        }
+    }
 
     return (
         <LevelStage
@@ -61,10 +80,12 @@ export default function LevelOne({ onComplete }) {
                 questions={questions}
                 imageMap={levelOneImages}
                 correctFeedback="Hebat! Kamu berhasil mengenalinya!"
+                wrongFeedback="Oops... jawabanmu belum tepat!"
                 closingMessage={LEVEL_ONE_DIALOGS.finish}
-                nextLevelLabel="Lanjut ke Level 2 →"
-                onComplete={onComplete}
-                onStatusChange={handleQuizStatus}
+                nextLevelLabel="Lanjut ke Level 2"
+                nextSignImage={signLevel2}
+                onComplete={handleComplete}
+                onStatusChange={handleStatusChange}
             />
         </LevelStage>
     )

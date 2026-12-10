@@ -1,36 +1,50 @@
-import bgLevel1 from '../assets/img/bg_level_1.jpeg'
+import { useNavigate } from 'react-router'
+import bgLevel2 from '../assets/img/bg_level_2.jpeg'
 import papanTulis from '../assets/img/papan_tulis.webp'
-import burungCendrawasih from '../assets/img/burung_cendrawasih.webp'
-import boySearching from '../assets/img/boy_searching.webp'
-import questions from '../data/level-one.json'
+import orangutan from '../assets/img/orangutan.webp'
+import girlSearching from '../assets/img/girl_searching.webp'
+import signLevel3 from '../assets/img/sign_level_3.webp'
+import questions from '../data/level-two.json'
 import LevelStage from '../components/LevelStage'
 import QuizBoard from '../components/QuizBoard'
 import ComicBubble from '../ui/ComicBubble'
 import useLevelDialog from '../hooks/useLevelDialog'
 
-const levelOneImages = import.meta.glob('../assets/img/level_1/*.jpg', {
-    eager: true,
-    import: 'default',
-})
-
-const LEVEL_ONE_DIALOGS = {
+const LEVEL_TWO_DIALOGS = {
     prompts: [
-        'Perhatikan gambar dan deskripsi berikut dengan baik... Jangan sampai salah mengenali!',
-        'Coba perhatikan lagi... ada petunjuk penting di deskripsi!',
-        'Jangan terburu-buru memilih jawaban!',
-        'Apakah kamu yakin dengan pilihanmu?',
+        'Perhatikan ciri wilayah berikut dengan teliti... Jangan sampai tertukar!',
+        'Ciri wilayahnya bisa jadi petunjuk utama!',
+        'Perhatikan perbedaan antara wilayah barat, tengah, dan timur!',
+        'Apakah ini termasuk Asiatis, Australis, atau Peralihan?',
     ],
-    correct: 'Hebat! Kamu berhasil mengenalinya! Kamu mulai memahami ciri-ciri makhluk hidup!',
-    wrong: 'Oops... jawabanmu belum tepat! Yuk, lebih teliti lagi di soal berikutnya!',
-    finish: 'Bagus! Kamu sudah mulai mengenali makhluk hidup. Sekarang... siap ke tantangan berikutnya?',
+    correct: 'Keren! Kamu berhasil menentukan wilayahnya! Kamu mulai memahami persebaran makhluk hidup!',
+    wrong: 'Oops... masih kurang tepat! Ingat ciri khas setiap wilayah ya!',
+    finish: 'Bagus! Kamu sudah memahami persebaran makhluk hidup. Tinggal satu tahap lagi untuk menyelesaikan misi!',
 }
 
 export default function LevelTwo({ onComplete }) {
-    const { bubble, handleQuizStatus } = useLevelDialog(LEVEL_ONE_DIALOGS)
+    const navigate = useNavigate()
+    const { bubble, handleQuizStatus } = useLevelDialog(LEVEL_TWO_DIALOGS)
+
+    const handleStatusChange = (event) => {
+        handleQuizStatus(event)
+        if (event.type === 'finish') {
+            localStorage.setItem('scoreLevel2', String(event.score))
+        }
+    }
+
+    const handleComplete = (score) => {
+        localStorage.setItem('scoreLevel2', String(score))
+        if (onComplete) {
+            onComplete(score)
+        } else {
+            navigate('/level-three')
+        }
+    }
 
     return (
         <LevelStage
-            background={bgLevel1}
+            background={bgLevel2}
             boardImage={papanTulis}
             decorations={
                 <>
@@ -43,28 +57,31 @@ export default function LevelTwo({ onComplete }) {
                     </div>
                     <img
                         draggable={false}
-                        className="absolute -scale-x-100 w-1/3 -bottom-5 left-20"
-                        src={boySearching}
-                        alt="boy_searching"
+                        className="absolute w-1/3 -bottom-5 left-20"
+                        src={girlSearching}
+                        alt="girl_searching"
                     />
                     <img
                         draggable={false}
-                        className="absolute w-1/4 h-auto left-0 top-0 translate-x-10/12"
-                        src={burungCendrawasih}
-                        alt="burung_cendrawasih"
+                        className="absolute w-1/4 h-auto left-0 top-0 translate-x-full translate-y-1/4"
+                        src={orangutan}
+                        alt="orangutan"
                     />
                 </>
             }
         >
             <QuizBoard
-                levelNumber={1}
+                levelNumber={2}
                 questions={questions}
-                imageMap={levelOneImages}
-                correctFeedback="Hebat! Kamu berhasil mengenalinya!"
-                closingMessage={LEVEL_ONE_DIALOGS.finish}
-                nextLevelLabel="Lanjut ke Level 2 →"
-                onComplete={onComplete}
-                onStatusChange={handleQuizStatus}
+                questionClassName="h-34"
+                questionTextClassName="text-base"
+                correctFeedback="Keren! Kamu berhasil menentukan wilayahnya!"
+                wrongFeedback="Oops... masih kurang tepat!"
+                closingMessage={LEVEL_TWO_DIALOGS.finish}
+                nextLevelLabel="Lanjut ke Level 3"
+                nextSignImage={signLevel3}
+                onComplete={handleComplete}
+                onStatusChange={handleStatusChange}
             />
         </LevelStage>
     )
