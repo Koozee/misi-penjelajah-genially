@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Wilayah Indonesia bagian barat memiliki hutan yang lebat dengan berbagai jenis hewan besar yang hidup di darat maupun di pepohonan.\nSementara itu, wilayah bagian timur memiliki lebih sedikit hewan besar, tetapi terdapat hewan yang memiliki cara berkembang biak unik dengan membawa anaknya di dalam kantong.\nPerbedaan yang tepat antara kedua wilayah tersebut adalah ...",
+    "answer": [
+      "Barat memiliki banyak reptil, timur banyak ikan",
+      "Barat banyak burung, timur banyak serangga",
+      "Barat banyak mamalia besar, timur banyak hewan berkantung",
+      "Barat sedikit hewan, timur sangat banyak hewan"
+    ],
+    "correct_answer": "Barat banyak mamalia besar, timur banyak hewan berkantung"
+  },
+  {
+    "question": "Suatu wilayah di Indonesia memiliki hutan yang sangat lebat dengan pohon-pohon tinggi dan udara yang lembap.\nDi wilayah ini banyak ditemukan hewan seperti kera, orangutan, serta berbagai jenis hewan besar lainnya yang hidup di darat maupun di pepohonan.\nWilayah tersebut termasuk ...",
+    "answer": [
+      "Asiatis",
+      "Australis",
+      "Peralihan",
+      "Kutub"
+    ],
+    "correct_answer": "Asiatis"
+  },
+  {
+    "question": "Suatu wilayah di Indonesia memiliki banyak hewan yang merupakan campuran dari dua wilayah besar. Selain itu, wilayah ini juga memiliki beberapa hewan unik yang hanya hidup di daerah tersebut.\nJumlah hewan besar di wilayah ini tidak sebanyak di wilayah barat Indonesia.\nPernyataan yang paling tepat adalah ...",
+    "answer": [
+      "Wilayah tersebut termasuk wilayah Asiatis",
+      "Wilayah tersebut termasuk wilayah Peralihan",
+      "Wilayah tersebut termasuk wilayah Australis",
+      "Wilayah tersebut tidak memiliki keanekaragaman hewan"
+    ],
+    "correct_answer": "Wilayah tersebut termasuk wilayah Peralihan"
+  },
+  {
+    "question": "Suatu wilayah di Indonesia memiliki fauna dengan ciri khas jumlah mamalia besar yang sedikit.\nNamun, wilayah ini memiliki banyak jenis burung dengan warna bulu yang cerah serta beberapa hewan dengan cara berkembang biak yang berbeda dari wilayah lain.\nPernyataan yang paling tepat adalah ...",
+    "answer": [
+      "Wilayah tersebut memiliki banyak mamalia besar",
+      "Wilayah tersebut termasuk wilayah Asiatis",
+      "Wilayah tersebut merupakan wilayah gurun",
+      "Wilayah tersebut termasuk wilayah Australis"
+    ],
+    "correct_answer": "Wilayah tersebut termasuk wilayah Australis"
+  },
+  {
+    "question": "Di suatu wilayah Indonesia, hutan tidak terlalu rapat seperti di bagian barat.\nNamun, wilayah ini memiliki berbagai jenis hewan yang unik dan hanya dapat ditemukan di daerah tersebut.\nWilayah ini juga menjadi tempat bertemunya dua jenis persebaran fauna.\nCiri wilayah tersebut adalah ...",
+    "answer": [
+      "Banyak hewan berkantung",
+      "Banyak mamalia besar",
+      "Tidak memiliki hutan",
+      "Memiliki campuran fauna dan hewan khas"
+    ],
+    "correct_answer": "Memiliki campuran fauna dan hewan khas"
+  },
+  {
+    "question": "Tumbuhan di Indonesia juga berbeda-beda.\nWilayah barat memiliki hutan hujan tropis dengan pohon tinggi dan rapat.\nWilayah timur memiliki tumbuhan yang lebih jarang dan tidak terlalu lebat.\nWilayah tengah memiliki campuran jenis tumbuhan dari kedua wilayah tersebut.\nPernyataan yang PALING TEPAT adalah ...",
+    "answer": [
+      "Semua wilayah memiliki tumbuhan yang sama",
+      "Wilayah tengah merupakan wilayah peralihan flora",
+      "Wilayah barat memiliki tumbuhan paling jarang",
+      "Wilayah timur memiliki hutan paling lebat"
+    ],
+    "correct_answer": "Wilayah tengah merupakan wilayah peralihan flora"
+  },
+  {
+    "question": "Wilayah pertama memiliki hewan seperti gajah, harimau, dan berbagai jenis kera.\nWilayah kedua memiliki hewan khas seperti komodo dan anoa yang tidak ditemukan di wilayah lain.\nPernyataan yang paling tepat adalah ...",
+    "answer": [
+      "Wilayah pertama memiliki hewan endemik",
+      "Wilayah kedua memiliki banyak mamalia besar",
+      "Wilayah pertama memiliki mamalia besar, wilayah kedua memiliki hewan khas",
+      "Kedua wilayah sama"
+    ],
+    "correct_answer": "Wilayah pertama memiliki mamalia besar, wilayah kedua memiliki hewan khas"
+  },
+  {
+    "question": "Wilayah barat Indonesia memiliki curah hujan tinggi sehingga banyak ditumbuhi hutan hujan tropis yang lebat.\nDi wilayah timur, kondisi alam cenderung lebih kering sehingga tumbuhan yang tumbuh tidak terlalu rapat dan lebih beragam jenisnya.\nPerbedaan flora yang tepat adalah ...",
+    "answer": [
+      "Barat hutan lebat, timur vegetasi lebih jarang dan beragam",
+      "Barat memiliki tumbuhan air, timur tidak",
+      "Barat hanya pohon besar, timur hanya rumput",
+      "Barat tidak ada tumbuhan, timur banyak tumbuhan"
+    ],
+    "correct_answer": "Barat hutan lebat, timur vegetasi lebih jarang dan beragam"
+  },
+  {
+    "question": "Wilayah A memiliki banyak hewan besar seperti gajah dan harimau.\nWilayah B memiliki hewan khas yang tidak ditemukan di wilayah lain, seperti komodo dan anoa.\nPerbedaan yang paling tepat antara kedua wilayah tersebut adalah ...",
+    "answer": [
+      "Wilayah A Australis, wilayah B Asiatis",
+      "Wilayah A Peralihan, wilayah B Australis",
+      "Wilayah A Asiatis, wilayah B Peralihan",
+      "Wilayah A Australis, wilayah B Peralihan"
+    ],
+    "correct_answer": "Wilayah A Asiatis, wilayah B Peralihan"
+  },
+  {
+    "question": "Wilayah pertama memiliki banyak hewan khas yang tidak ditemukan di tempat lain.\nWilayah kedua memiliki hewan berkantung dan jumlah hewan besar sangat sedikit.\nKedua wilayah memiliki perbedaan dalam jenis fauna yang dominan.\nPerbedaan tersebut menunjukkan bahwa ...",
+    "answer": [
+      "Wilayah pertama Peralihan, wilayah kedua Australis",
+      "Wilayah pertama Australis",
+      "Wilayah kedua Peralihan",
+      "Keduanya sama"
+    ],
+    "correct_answer": "Wilayah pertama Peralihan, wilayah kedua Australis"
+  }
+]

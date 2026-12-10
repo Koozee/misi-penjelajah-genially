@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Seorang peneliti menemukan beberapa hewan di suatu wilayah Indonesia, yaitu gajah, harimau, dan berbagai jenis kera.\nWilayah tersebut memiliki hutan yang lebat dengan pohon-pohon tinggi dan curah hujan yang tinggi.\nBerdasarkan ciri tersebut, wilayah tersebut termasuk ...",
+    "answer": [
+      "Australis",
+      "Peralihan",
+      "Asiatis",
+      "Kutub"
+    ],
+    "correct_answer": "Asiatis"
+  },
+  {
+    "question": "Wilayah A memiliki banyak hewan berkantung dan burung berwarna cerah.\nWilayah B memiliki hewan khas seperti komodo dan anoa.\nWilayah C memiliki banyak hewan besar seperti gajah dan harimau.\nUrutan klasifikasi wilayah A, B, dan C yang tepat adalah ...",
+    "answer": [
+      "Asiatis – Australis – Peralihan",
+      "Australis – Peralihan – Asiatis",
+      "Peralihan – Asiatis – Australis",
+      "Australis – Asiatis – Peralihan"
+    ],
+    "correct_answer": "Australis – Peralihan – Asiatis"
+  },
+  {
+    "question": "Perhatikan ciri-ciri berikut:\n1. Memiliki hewan khas yang tidak ditemukan di wilayah lain\n2. Merupakan campuran dari dua wilayah fauna\n3. Banyak hewan berkantung\n4. Banyak mamalia besar\nCiri yang paling tepat untuk wilayah Peralihan adalah ...",
+    "answer": [
+      "1 dan 2",
+      "2 dan 3",
+      "3 dan 4",
+      "1 dan 4"
+    ],
+    "correct_answer": "1 dan 2"
+  },
+  {
+    "question": "Seorang siswa mengelompokkan wilayah sebagai berikut:\n- Kelompok 1: hewan berkantung dan burung berwarna cerah\n- Kelompok 2: hewan khas seperti komodo\n- Kelompok 3: hewan besar seperti gajah dan harimau\nKlasifikasi yang benar adalah ...",
+    "answer": [
+      "1 = Asiatis, 2 = Australis, 3 = Peralihan",
+      "1 = Australis, 2 = Peralihan, 3 = Asiatis",
+      "1 = Peralihan, 2 = Asiatis, 3 = Australis",
+      "1 = Asiatis, 2 = Peralihan, 3 = Australis"
+    ],
+    "correct_answer": "1 = Australis, 2 = Peralihan, 3 = Asiatis"
+  },
+  {
+    "question": "Wilayah X memiliki hutan lebat dan banyak mamalia besar.\nWilayah Y memiliki hewan berkantung dan burung berwarna cerah.\nWilayah Z memiliki hewan khas yang tidak ditemukan di wilayah lain.\nAnalisis yang tepat adalah ...",
+    "answer": [
+      "X = Peralihan, Y = Asiatis, Z = Australis",
+      "X = Australis, Y = Peralihan, Z = Asiatis",
+      "X = Australis, Y = Asiatis, Z = Peralihan",
+      "X = Asiatis, Y = Australis, Z = Peralihan"
+    ],
+    "correct_answer": "X = Asiatis, Y = Australis, Z = Peralihan"
+  },
+  {
+    "question": "Perhatikan data berikut:\n- Cenderawasih dan kanguru\n- Komodo dan anoa\n- Gajah dan harimau\nPengelompokan wilayah yang tepat adalah ...",
+    "answer": [
+      "Australis – Peralihan – Asiatis",
+      "Asiatis – Australis – Peralihan",
+      "Peralihan – Asiatis – Australis",
+      "Australis – Asiatis – Peralihan"
+    ],
+    "correct_answer": "Australis – Peralihan – Asiatis"
+  },
+  {
+    "question": "Suatu wilayah memiliki sedikit hewan besar, tetapi banyak hewan berkantung dan burung berwarna cerah.\nWilayah lain memiliki hewan khas yang hanya hidup di wilayah tersebut.\nAnalisis yang tepat adalah ...",
+    "answer": [
+      "Wilayah pertama Asiatis",
+      "Wilayah kedua Australis",
+      "Wilayah pertama Australis, wilayah kedua Peralihan",
+      "Keduanya Asiatis"
+    ],
+    "correct_answer": "Wilayah pertama Australis, wilayah kedua Peralihan"
+  },
+  {
+    "question": "Seorang siswa membuat tabel:\n- Wilayah A: hutan lebat, banyak mamalia besar\n- Wilayah B: banyak hewan berkantung\n- Wilayah C: banyak hewan khas\nUrutan wilayah A, B, dan C adalah ...",
+    "answer": [
+      "Australis – Asiatis – Peralihan",
+      "Peralihan – Australis – Asiatis",
+      "Asiatis – Peralihan – Australis",
+      "Asiatis – Australis – Peralihan"
+    ],
+    "correct_answer": "Asiatis – Australis – Peralihan"
+  },
+  {
+    "question": "Perhatikan pernyataan berikut:\n- Wilayah 1: banyak mamalia besar\n- Wilayah 2: banyak hewan berkantung\n- Wilayah 3: banyak hewan khas\nPasangan wilayah dan ciri yang tepat adalah ...",
+    "answer": [
+      "1 = Australis, 2 = Asiatis, 3 = Peralihan",
+      "1 = Asiatis, 2 = Australis, 3 = Peralihan",
+      "1 = Peralihan, 2 = Asiatis, 3 = Australis",
+      "1 = Australis, 2 = Peralihan, 3 = Asiatis"
+    ],
+    "correct_answer": "1 = Asiatis, 2 = Australis, 3 = Peralihan"
+  },
+  {
+    "question": "Wilayah A memiliki hutan lebat dan banyak hewan besar.\nWilayah B memiliki campuran fauna serta hewan khas.\nWilayah C memiliki hewan berkantung dan sedikit mamalia besar.\nKesimpulan yang paling tepat adalah ...",
+    "answer": [
+      "A = Asiatis, B = Peralihan, C = Australis",
+      "A = Australis, B = Asiatis, C = Peralihan",
+      "A = Peralihan, B = Australis, C = Asiatis",
+      "A = Australis, B = Peralihan, C = Asiatis"
+    ],
+    "correct_answer": "A = Asiatis, B = Peralihan, C = Australis"
+  }
+]
