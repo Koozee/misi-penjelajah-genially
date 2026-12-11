@@ -42,8 +42,7 @@ export function getScoreSummary() {
     const nilaiLevel1 = getLevelScore(1)
     const nilaiLevel2 = getLevelScore(2)
     const nilaiLevel3 = getLevelScore(3)
-    const totalNilai = nilaiLevel1 + nilaiLevel2 + nilaiLevel3
-
+    const totalNilai = Math.trunc(((nilaiLevel1 + nilaiLevel2 + nilaiLevel3) / 3) * 100) / 100
     return {
         nama,
         nilaiLevel1,
